@@ -1,0 +1,14 @@
+{
+  "name": "polymarket-us-8coin-collector",
+  "version": "1.0.0",
+  "description": "Architecture & open-source 8-coin 5-minute WebSocket quote collector starter for Polymarket US",
+  "main": "poly_us_8coin_ws_starter.cjs",
+  "scripts": {
+    "test": "node poly_us_8coin_ws_starter.cjs --self-test",
+    "start": "node poly_us_8coin_ws_starter.cjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
